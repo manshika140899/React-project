@@ -1,0 +1,103 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+.navbar{
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:25px 80px;
+    position:absolute;
+    top:0;
+    left:0;
+    z-index:100;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:white;
+}
+
+.logo-icon{
+    font-size:28px;
+}
+
+.logo h2{
+    font-size:23px;
+    font-weight:700;
+    letter-spacing:1px;
+}
+
+.nav-links{
+    display:flex;
+    list-style:none;
+    gap:45px;
+}
+
+.nav-links a{
+    text-decoration:none;
+    color:white;
+    font-size:14px;
+    font-weight:600;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#ffe5e5;
+}
+
+.download-btn{
+    padding:12px 28px;
+    border:2px solid white;
+    background:transparent;
+    color:white;
+    border-radius:40px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.3s;
+}
+
+.download-btn:hover{
+    background:white;
+    color:#ff4d5a;
+}
+
+@media(max-width:900px){
+
+.navbar{
+    flex-direction:column;
+    gap:20px;
+    padding:20px;
+}
+
+.nav-links{
+    gap:20px;
+}
+
+}
+
+@media (max-width:768px){
+
+.download-btn{
+    display:none;
+}
+
+}
+
+@media (max-width:768px){
+
+.phone-img{
+    width:220px;
+    transform:rotate(15deg);
+    margin-top:20px;
+}
+
+}
+
+
+
